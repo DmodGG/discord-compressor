@@ -54,3 +54,7 @@ dotnet publish -c Release -r win-x64 --self-contained -p:PublishSingleFile=true 
 - `src/Compressor.cs`: finds ffmpeg, probes the clip, plans bitrate/resolution/fps, runs the encode, and checks the size.
 - `src/MainForm.cs`: the drag-and-drop window.
 - `src/Program.cs`: entry point (window, launch-argument files, `--cli` mode).
+
+## License
+
+MIT: use, copy, modify, share or sell your copy however you like. Just keep the copyright and license notice in it. See [LICENSE](LICENSE).

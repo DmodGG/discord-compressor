@@ -1,0 +1,7 @@
+bin/
+obj/
+app/
+release/
+*.result.txt
+*.user
+.vs/
